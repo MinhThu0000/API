@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Thuc hanh Net\\ProductManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\migrations\\20251106085428_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\migrations\\20251106085428_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\validators\\productcreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\validators\\productcreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|d:\\thuc hanh net\\productmanagement\\productmanagement\\productmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{796283D6-F3B5-468F-A7E1-9BD130EC5210}|ProductManagement\\ProductManagement.csproj|solutionrelative:productmanagement\\productmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251106085428_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Migrations\\20251106085428_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Migrations\\20251106085428_InitialCreate.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Migrations\\20251106085428_InitialCreate.cs",
+              "RelativeToolTip": "ProductManagement\\Migrations\\20251106085428_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:54:28.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Program.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Program.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Program.cs",
+              "RelativeToolTip": "ProductManagement\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:52:46.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "ProductManagement\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:17:12.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductCreateDtoValidator.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Validators\\ProductCreateDtoValidator.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Validators\\ProductCreateDtoValidator.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Validators\\ProductCreateDtoValidator.cs",
+              "RelativeToolTip": "ProductManagement\\Validators\\ProductCreateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:20:47.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductManagement\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:16:05.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Services\\ProductService.cs",
+              "RelativeToolTip": "ProductManagement\\Services\\ProductService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAhwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:17:49.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ProductManagement\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:18:46.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "ProductManagement\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:18:34.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProductManagement\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:22:44.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "ProductManagement\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:20:12.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\Models\\Product.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\Models\\Product.cs",
+              "RelativeToolTip": "ProductManagement\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:19:45.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductManagement\\appsettings.json",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\appsettings.json",
+              "RelativeToolTip": "ProductManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T08:21:20.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\DTOs\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "ProductManagement\\DTOs\\ProductCreateDto.cs",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\DTOs\\ProductCreateDto.cs",
+              "RelativeToolTip": "ProductManagement\\DTOs\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:20:23.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductManagement",
+              "DocumentMoniker": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\ProductManagement.csproj",
+              "RelativeDocumentMoniker": "ProductManagement\\ProductManagement.csproj",
+              "ToolTip": "D:\\Thuc hanh Net\\ProductManagement\\ProductManagement\\ProductManagement.csproj",
+              "RelativeToolTip": "ProductManagement\\ProductManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T08:16:26.387Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 170,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 890,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
